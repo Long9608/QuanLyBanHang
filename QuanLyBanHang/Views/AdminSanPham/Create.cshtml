@@ -1,0 +1,48 @@
+﻿@model QuanLyBanHang.Models.SanPham
+@{
+    ViewData["Title"] = "Thêm Đồ Uống";
+}
+
+<h2>Thêm Đồ Uống Mới</h2>
+<hr />
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="Create" method="post" enctype="multipart/form-data">
+            <div class="mb-3">
+                <label class="form-label fw-bold">Tên Đồ Uống</label>
+                <input asp-for="TenSp" class="form-control" required />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-bold">Danh Mục</label>
+                <input asp-for="DanhMuc" class="form-control" />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-bold">Giá Bán</label>
+                <input asp-for="GiaBan" type="number" class="form-control" required />
+            </div>
+
+            <div class="mb-3 p-3 border rounded bg-light">
+                <label class="form-label fw-bold text-primary"><i class="bi bi-image"></i> Hình Ảnh Món</label>
+                <input type="file" name="fileUpload" class="form-control" accept="image/*" />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-bold">Mô Tả</label>
+                <textarea asp-for="MoTa" class="form-control" rows="3"></textarea>
+            </div>
+
+            <div class="mb-3 form-check">
+                <input class="form-check-input" type="checkbox" id="TrangThai" name="TrangThai" value="true" checked>
+                <input type="hidden" name="TrangThai" value="false" />
+                <label class="form-check-label fw-bold" for="TrangThai">Đang bán</label>
+            </div>
+
+            <div class="mt-4">
+                <button type="submit" class="btn btn-success"><i class="bi bi-save"></i> Lưu lại</button>
+                <a asp-action="Index" class="btn btn-secondary ms-2">Hủy bỏ</a>
+            </div>
+        </form>
+    </div>
+</div>

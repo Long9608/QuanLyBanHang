@@ -1,0 +1,47 @@
+﻿@model QuanLyBanHang.Models.NhanVien
+@{
+    ViewData["Title"] = "Sửa Nhân Viên";
+}
+
+<div class="container mt-4">
+    <h2>Chỉnh sửa Nhân Viên: <span class="text-primary">@Model.HoTen</span></h2>
+    <hr />
+    <div class="row">
+        <div class="col-md-6">
+            <form asp-action="Edit" method="post">
+                <input type="hidden" asp-for="MaNv" />
+
+                <div class="mb-3">
+                    <label class="form-label fw-bold">Họ Tên</label>
+                    <input asp-for="HoTen" class="form-control" required />
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-bold">Số Điện Thoại</label>
+                    <input asp-for="SoDienThoai" class="form-control" />
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-bold">Email</label>
+                    <input asp-for="Email" type="email" class="form-control" />
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-bold">Chức Vụ</label>
+                    <input asp-for="ChucVu" class="form-control" />
+                </div>
+
+                <div class="mb-3 form-check">
+                    <input class="form-check-input" type="checkbox" id="TrangThai" name="TrangThai" value="true" @(Model?.TrangThai == true ? "checked" : "")>
+                    <input type="hidden" name="TrangThai" value="false" />
+                    <label class="form-check-label" for="TrangThai">Đang làm việc</label>
+                </div>
+
+                <div class="mt-4">
+                    <button type="submit" class="btn btn-warning"><i class="bi bi-pencil-square"></i> Cập nhật</button>
+                    <a asp-action="Index" class="btn btn-secondary ms-2">Hủy bỏ</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

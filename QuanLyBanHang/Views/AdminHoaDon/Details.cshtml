@@ -1,0 +1,51 @@
+﻿@model QuanLyBanHang.Models.HoaDon
+@{
+    ViewData["Title"] = "Chi Tiết Hóa Đơn";
+}
+
+<div class="card mb-4">
+    <div class="card-header bg-dark text-white">
+        <h5>Chi Tiết Hóa Đơn: #@Model.MaHd</h5>
+    </div>
+    <div class="card-body">
+        <div class="row mb-3">
+            <div class="col-md-6">
+                <p><strong>Ngày tạo:</strong> @Model.NgayTao?.ToString("dd/MM/yyyy HH:mm")</p>
+                <p><strong>Trạng thái:</strong> @Model.TrangThai</p>
+                <p><strong>Ghi chú:</strong> @Model.GhiChu</p>
+            </div>
+            <div class="col-md-6">
+                <p><strong>Nhân viên xử lý:</strong> @(Model.NhanVien?.HoTen ?? "Khách tự đặt")</p>
+            </div>
+        </div>
+
+        <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th>Sản Phẩm</th>
+                    <th>Số Lượng</th>
+                    <th>Đơn Giá</th>
+                    <th>Thành Tiền</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var cthd in Model.ChiTietHoaDons)
+                {
+                    <tr>
+                        <td>@(cthd.SanPham?.TenSp ?? "SP đã xóa")</td>
+                        <td>@cthd.SoLuong</td>
+                        <td>@cthd.DonGiaTaiThoiDiem?.ToString("N0") đ</td>
+                        <td>@((cthd.SoLuong * cthd.DonGiaTaiThoiDiem)?.ToString("N0")) đ</td>
+                    </tr>
+                }
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="3" class="text-end fw-bold">Tổng Cộng:</td>
+                    <td class="text-danger fw-bold fs-5">@Model.TongTien?.ToString("N0") đ</td>
+                </tr>
+            </tfoot>
+        </table>
+        <a asp-action="Index" class="btn btn-secondary mt-3">Quay Lại</a>
+    </div>
+</div>

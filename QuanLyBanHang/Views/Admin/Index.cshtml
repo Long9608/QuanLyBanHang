@@ -1,0 +1,139 @@
+﻿@{
+    ViewData["Title"] = "Bảng Điều Khiển";
+}
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<div class="container mt-4">
+    <div class="row mb-4">
+        <div class="col-12">
+            <h2 class="fw-bold">Bảng Điều Khiển Quản Trị</h2>
+            <p class="text-muted">Chào mừng bạn đến với khu vực quản lý hệ thống.</p>
+        </div>
+    </div>
+
+    <div class="row mb-5">
+        <div class="col-xl-4 col-md-6 mb-4">
+            <div class="card border-0 shadow h-100 py-2 bg-primary text-white">
+                <div class="card-body">
+                    <div class="row no-gutters align-items-center">
+                        <div class="col mr-2">
+                            <div class="text-xs font-weight-bold text-uppercase mb-1">Kho hàng</div>
+                            <div class="h5 mb-0 font-weight-bold">Quản lý Sản Phẩm</div>
+                        </div>
+                        <div class="col-auto">
+                            <i class="bi bi-box-seam fa-2x text-white-50 fs-1"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-footer d-flex align-items-center justify-content-between border-top-0 bg-primary">
+                    <a class="small text-white stretched-link text-decoration-none" asp-controller="AdminSanPham" asp-action="Index">Truy cập ngay <i class="bi bi-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-xl-4 col-md-6 mb-4">
+            <div class="card border-0 shadow h-100 py-2 bg-success text-white">
+                <div class="card-body">
+                    <div class="row no-gutters align-items-center">
+                        <div class="col mr-2">
+                            <div class="text-xs font-weight-bold text-uppercase mb-1">Nhân sự</div>
+                            <div class="h5 mb-0 font-weight-bold">Quản lý Nhân Viên</div>
+                        </div>
+                        <div class="col-auto">
+                            <i class="bi bi-people fa-2x text-white-50 fs-1"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-footer d-flex align-items-center justify-content-between border-top-0 bg-success">
+                    <a class="small text-white stretched-link text-decoration-none" asp-controller="AdminNhanVien" asp-action="Index">Truy cập ngay <i class="bi bi-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-xl-4 col-md-6 mb-4">
+            <div class="card border-0 shadow h-100 py-2 bg-info text-white">
+                <div class="card-body">
+                    <div class="row no-gutters align-items-center">
+                        <div class="col mr-2">
+                            <div class="text-xs font-weight-bold text-uppercase mb-1">Giao dịch</div>
+                            <div class="h5 mb-0 font-weight-bold">Quản lý Hóa Đơn</div>
+                        </div>
+                        <div class="col-auto">
+                            <i class="bi bi-receipt fa-2x text-white-50 fs-1"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-footer d-flex align-items-center justify-content-between border-top-0 bg-info">
+                    <a class="small text-white stretched-link text-decoration-none" asp-controller="AdminHoaDon" asp-action="Index">Truy cập ngay <i class="bi bi-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    @if (ViewBag.Labels != null && ViewBag.Values != null)
+    {
+        <h4 class="fw-bold mb-4 border-bottom pb-2">Báo Cáo Thống Kê</h4>
+        <div class="row">
+            <div class="col-md-8">
+                <div class="card shadow mb-4">
+                    <div class="card-header py-3 bg-white">
+                        <h6 class="m-0 font-weight-bold text-primary">Biểu Đồ Doanh Thu (7 Ngày Gần Nhất)</h6>
+                    </div>
+                    <div class="card-body">
+                        <canvas id="myChart" height="120"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card shadow mb-4">
+                    <div class="card-header py-3 bg-white">
+                        <h6 class="m-0 font-weight-bold text-success">Top 5 Bán Chạy</h6>
+                    </div>
+                    <div class="card-body p-0">
+                        <ul class="list-group list-group-flush">
+                            @if (ViewBag.TopSanPhams != null)
+                            {
+                                foreach (var sp in ViewBag.TopSanPhams)
+                                {
+                                    <li class="list-group-item d-flex justify-content-between align-items-center px-3 py-3">
+                                        @sp.TenSp
+                                        <span class="badge bg-primary rounded-pill">@sp.TongSoLuong đã bán</span>
+                                    </li>
+                                }
+                            }
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <script>
+            document.addEventListener("DOMContentLoaded", function () {
+                const labels = @Json.Serialize(ViewBag.Labels);
+                const dataValues = @Json.Serialize(ViewBag.Values);
+                const ctx = document.getElementById('myChart').getContext('2d');
+
+                new Chart(ctx, {
+                    type: 'bar',
+                    data: {
+                        labels: labels,
+                        datasets: [{
+                            label: 'Doanh thu (VNĐ)',
+                            data: dataValues,
+                            backgroundColor: 'rgba(54, 162, 235, 0.6)',
+                            borderColor: 'rgba(54, 162, 235, 1)',
+                            borderWidth: 1,
+                            borderRadius: 4
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        scales: { y: { beginAtZero: true } }
+                    }
+                });
+            });
+        </script>
+    }
+</div>

@@ -1,0 +1,78 @@
+﻿@model IEnumerable<QuanLyBanHang.Models.SanPham>
+@{
+    ViewData["Title"] = "Thực Đơn Đồ Uống";
+    var danhMucs = ViewBag.DanhMucs as List<string>;
+    var currentDanhMuc = Context.Request.Query["danhMuc"].ToString();
+}
+
+<div class="row">
+    <div class="col-md-3">
+        <div class="card mb-4 border-0 shadow-sm">
+            <div class="card-header bg-success text-white fw-bold">
+                <i class="bi bi-list"></i> Danh Mục Đồ Uống
+            </div>
+            <ul class="list-group list-group-flush">
+                <a href="@Url.Action("Index", "Home")" class="list-group-item list-group-item-action @(string.IsNullOrEmpty(currentDanhMuc) ? "active" : "")">
+                    Tất cả
+                </a>
+                @if (danhMucs != null)
+                {
+                    foreach (var dm in danhMucs)
+                    {
+                        <a href="@Url.Action("Index", "Home", new { danhMuc = dm })" class="list-group-item list-group-item-action @(currentDanhMuc == dm ? "active bg-success border-success" : "")">
+                            @dm
+                        </a>
+                    }
+                }
+            </ul>
+        </div>
+    </div>
+
+    <div class="col-md-9">
+        <h4 class="mb-4 fw-bold border-bottom pb-2">Thực Đơn Của Chúng Tôi</h4>
+
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+            @foreach (var item in Model)
+            {
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0 rounded-3 overflow-hidden">
+
+                        @if (!string.IsNullOrEmpty(item.HinhAnh))
+                        {
+                            <img src="~/images/@item.HinhAnh" class="card-img-top" alt="@item.TenSp" style="height: 200px; object-fit: cover;">
+                        }
+                        else
+                        {
+                            <div class="card-img-top bg-light d-flex flex-column align-items-center justify-content-center text-muted" style="height: 200px;">
+                                <i class="bi bi-cup-straw" style="font-size: 3rem;"></i>
+                                <span class="mt-2">Chưa có ảnh</span>
+                            </div>
+                        }
+
+                        <div class="card-body text-center">
+                            <h5 class="card-title fw-bold text-dark">@item.TenSp</h5>
+                            <h6 class="text-danger fw-bold fs-5 mb-2">@item.GiaBan.ToString("N0") VNĐ</h6>
+                            <p class="card-text text-muted small text-truncate" title="@item.MoTa">@item.MoTa</p>
+                        </div>
+
+                        <div class="card-footer bg-white border-top-0 d-flex justify-content-between p-3">
+                            <a asp-action="ChiTiet" asp-route-id="@item.MaSp" class="btn btn-outline-info btn-sm w-100 me-2">Chi tiết</a>
+                            <form asp-controller="Cart" asp-action="AddToCart" method="post" class="w-100">
+                                <input type="hidden" name="id" value="@item.MaSp" />
+                                <button type="submit" class="btn btn-primary btn-sm w-100"><i class="bi bi-cart-plus"></i> Thêm</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+
+        @if (!Model.Any())
+        {
+            <div class="alert alert-warning text-center mt-4">
+                <i class="bi bi-exclamation-circle fs-4 d-block mb-2"></i>
+                Hiện tại không có đồ uống nào phù hợp với tìm kiếm của bạn!
+            </div>
+        }
+    </div>
+</div>

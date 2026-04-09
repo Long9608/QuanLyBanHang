@@ -1,0 +1,534 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|c:\\users\\pc\\source\\repos\\quanlybanhang\\quanlybanhang\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|c:\\users\\pc\\source\\repos\\quanlybanhang\\quanlybanhang\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|c:\\users\\pc\\source\\repos\\quanlybanhang\\quanlybanhang\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|c:\\users\\pc\\source\\repos\\quanlybanhang\\quanlybanhang\\views\\adminsanpham\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\views\\adminsanpham\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|c:\\users\\pc\\source\\repos\\quanlybanhang\\quanlybanhang\\views\\adminsanpham\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\views\\adminsanpham\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|c:\\users\\pc\\source\\repos\\quanlybanhang\\quanlybanhang\\views\\adminsanpham\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\views\\adminsanpham\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|c:\\users\\pc\\source\\repos\\quanlybanhang\\quanlybanhang\\views\\adminsanpham\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\views\\adminsanpham\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|c:\\users\\pc\\source\\repos\\quanlybanhang\\quanlybanhang\\controllers\\adminsanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\controllers\\adminsanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|c:\\users\\pc\\source\\repos\\quanlybanhang\\quanlybanhang\\models\\entities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\models\\entities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|c:\\users\\pc\\source\\repos\\quanlybanhang\\quanlybanhang\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|c:\\users\\pc\\source\\repos\\quanlybanhang\\quanlybanhang\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|c:\\users\\pc\\source\\repos\\quanlybanhang\\quanlybanhang\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|c:\\users\\pc\\source\\repos\\quanlybanhang\\quanlybanhang\\models\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\models\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|c:\\users\\pc\\source\\repos\\quanlybanhang\\quanlybanhang\\views\\adminnhanvien\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\views\\adminnhanvien\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|c:\\users\\pc\\source\\repos\\quanlybanhang\\quanlybanhang\\views\\adminnhanvien\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\views\\adminnhanvien\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|c:\\users\\pc\\source\\repos\\quanlybanhang\\quanlybanhang\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|c:\\users\\pc\\source\\repos\\quanlybanhang\\quanlybanhang\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|c:\\users\\pc\\source\\repos\\quanlybanhang\\quanlybanhang\\views\\adminhoadon\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\views\\adminhoadon\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|c:\\users\\pc\\source\\repos\\quanlybanhang\\quanlybanhang\\views\\adminhoadon\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\views\\adminhoadon\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|c:\\users\\pc\\source\\repos\\quanlybanhang\\quanlybanhang\\controllers\\adminhoadoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\controllers\\adminhoadoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|c:\\users\\pc\\source\\repos\\quanlybanhang\\quanlybanhang\\views\\adminnhanvien\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\views\\adminnhanvien\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|c:\\users\\pc\\source\\repos\\quanlybanhang\\quanlybanhang\\controllers\\adminnhanviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\controllers\\adminnhanviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|c:\\users\\pc\\source\\repos\\quanlybanhang\\quanlybanhang\\views\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\views\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|c:\\users\\pc\\source\\repos\\quanlybanhang\\quanlybanhang\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|c:\\users\\pc\\source\\repos\\quanlybanhang\\quanlybanhang\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|c:\\users\\pc\\source\\repos\\quanlybanhang\\quanlybanhang\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|c:\\users\\pc\\source\\repos\\quanlybanhang\\quanlybanhang\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|c:\\users\\pc\\source\\repos\\quanlybanhang\\quanlybanhang\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|c:\\users\\pc\\source\\repos\\quanlybanhang\\quanlybanhang\\helpers\\sessionhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\helpers\\sessionhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|c:\\users\\pc\\source\\repos\\quanlybanhang\\quanlybanhang\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F9E4FE5-E5A3-4F1C-9995-8FDFCDCE184E}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Entities.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Models\\Entities.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Models\\Entities.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Models\\Entities.cs",
+              "RelativeToolTip": "QuanLyBanHang\\Models\\Entities.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T08:26:19.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdminSanPhamController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Controllers\\AdminSanPhamController.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Controllers\\AdminSanPhamController.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Controllers\\AdminSanPhamController.cs",
+              "RelativeToolTip": "QuanLyBanHang\\Controllers\\AdminSanPhamController.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAQwIwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T08:35:29.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Views\\AdminSanPham\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Views\\AdminSanPham\\Index.cshtml",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Views\\AdminSanPham\\Index.cshtml",
+              "RelativeToolTip": "QuanLyBanHang\\Views\\AdminSanPham\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T08:36:17.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Views\\AdminSanPham\\Delete.cshtml",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Views\\AdminSanPham\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Views\\AdminSanPham\\Delete.cshtml",
+              "RelativeToolTip": "QuanLyBanHang\\Views\\AdminSanPham\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T08:37:08.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Views\\AdminSanPham\\Create.cshtml",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Views\\AdminSanPham\\Create.cshtml",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Views\\AdminSanPham\\Create.cshtml",
+              "RelativeToolTip": "QuanLyBanHang\\Views\\AdminSanPham\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T08:36:35.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Views\\AdminSanPham\\Edit.cshtml",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Views\\AdminSanPham\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Views\\AdminSanPham\\Edit.cshtml",
+              "RelativeToolTip": "QuanLyBanHang\\Views\\AdminSanPham\\Edit.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwDkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T08:36:53.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\appsettings.json",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\appsettings.json",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\appsettings.json",
+              "RelativeToolTip": "QuanLyBanHang\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-09T08:26:54.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Program.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Program.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Program.cs",
+              "RelativeToolTip": "QuanLyBanHang\\Program.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T08:27:05.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "QuanLyBanHang\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAADUAAACFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T08:30:25.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "QuanLyBanHang\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAABwAAAAAAAAAAAAYwE0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T08:31:06.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "QuanLyBanHang\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T14:49:42.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "QuanLyBanHang\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAYwK0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T08:27:36.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Models\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Models\\RegisterViewModel.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Models\\RegisterViewModel.cs",
+              "RelativeToolTip": "QuanLyBanHang\\Models\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T14:48:21.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Views\\AdminNhanVien\\Edit.cshtml",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Views\\AdminNhanVien\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Views\\AdminNhanVien\\Edit.cshtml",
+              "RelativeToolTip": "QuanLyBanHang\\Views\\AdminNhanVien\\Edit.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAwwC4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T09:02:54.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "QuanLyBanHang\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAQwDMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T08:42:33.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Views\\Admin\\Index.cshtml",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "QuanLyBanHang\\Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAQwIoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T08:43:01.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AdminHoaDonController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Controllers\\AdminHoaDonController.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Controllers\\AdminHoaDonController.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Controllers\\AdminHoaDonController.cs",
+              "RelativeToolTip": "QuanLyBanHang\\Controllers\\AdminHoaDonController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T08:46:49.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Views\\AdminHoaDon\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Views\\AdminHoaDon\\Index.cshtml",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Views\\AdminHoaDon\\Index.cshtml",
+              "RelativeToolTip": "QuanLyBanHang\\Views\\AdminHoaDon\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T08:47:30.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Views\\AdminHoaDon\\Details.cshtml",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Views\\AdminHoaDon\\Details.cshtml",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Views\\AdminHoaDon\\Details.cshtml",
+              "RelativeToolTip": "QuanLyBanHang\\Views\\AdminHoaDon\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T08:47:45.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Views\\AdminNhanVien\\Create.cshtml",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Views\\AdminNhanVien\\Create.cshtml",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Views\\AdminNhanVien\\Create.cshtml",
+              "RelativeToolTip": "QuanLyBanHang\\Views\\AdminNhanVien\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T09:02:34.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Views\\AdminNhanVien\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Views\\AdminNhanVien\\Index.cshtml",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Views\\AdminNhanVien\\Index.cshtml",
+              "RelativeToolTip": "QuanLyBanHang\\Views\\AdminNhanVien\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T08:37:56.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AdminNhanVienController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Controllers\\AdminNhanVienController.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Controllers\\AdminNhanVienController.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Controllers\\AdminNhanVienController.cs",
+              "RelativeToolTip": "QuanLyBanHang\\Controllers\\AdminNhanVienController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwCsAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T08:37:27.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ForgotPassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Views\\Account\\ForgotPassword.cshtml",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Views\\Account\\ForgotPassword.cshtml",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Views\\Account\\ForgotPassword.cshtml",
+              "RelativeToolTip": "QuanLyBanHang\\Views\\Account\\ForgotPassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T08:35:09.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "QuanLyBanHang\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAQwDQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T08:31:31.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "QuanLyBanHang\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T08:30:53.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Controllers\\CartController.cs",
+              "RelativeToolTip": "QuanLyBanHang\\Controllers\\CartController.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAQwG0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T08:30:11.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "QuanLyBanHang\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T08:29:54.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Models\\CartItem.cs",
+              "RelativeToolTip": "QuanLyBanHang\\Models\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T08:29:43.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "SessionHelper.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Helpers\\SessionHelper.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Helpers\\SessionHelper.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Helpers\\SessionHelper.cs",
+              "RelativeToolTip": "QuanLyBanHang\\Helpers\\SessionHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T08:28:06.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Models\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\QuanLyBanHang\\QuanLyBanHang\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "QuanLyBanHang\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T08:26:41.459Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

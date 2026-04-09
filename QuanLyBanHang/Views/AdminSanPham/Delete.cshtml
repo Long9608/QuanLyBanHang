@@ -1,0 +1,25 @@
+﻿@model QuanLyBanHang.Models.SanPham
+@{
+    ViewData["Title"] = "Xóa Sản Phẩm";
+}
+
+<h3 class="text-danger">Bạn có chắc chắn muốn xóa sản phẩm này không?</h3>
+<div>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-3">Mã Sản Phẩm</dt>
+        <dd class="col-sm-9">@Model.MaSp</dd>
+
+        <dt class="col-sm-3">Tên Sản Phẩm</dt>
+        <dd class="col-sm-9">@Model.TenSp</dd>
+
+        <dt class="col-sm-3">Giá Bán</dt>
+        <dd class="col-sm-9">@Model.GiaBan.ToString("N0") đ</dd>
+    </dl>
+
+    <form asp-action="Delete" method="post">
+        <input type="hidden" asp-for="MaSp" />
+        <button type="submit" class="btn btn-danger">Xóa Sản Phẩm</button>
+        <a asp-action="Index" class="btn btn-secondary">Hủy bỏ</a>
+    </form>
+</div>
